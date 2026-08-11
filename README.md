@@ -1,6 +1,8 @@
 # Global Human Trafficking Offences Analysis (2003–2023)
 
-![Uploading Screenshot 2026-08-09 221050.png…]()
+<img width="554" height="342" alt="Screenshot 2026-08-09 221050" src="https://github.com/user-attachments/assets/242288f9-e327-4972-86f0-2f70f4f9fcd6" />
+
+
 
 ## Project Overview
 
