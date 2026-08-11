@@ -1,0 +1,2 @@
+# Global-Human-Trafficking-Offences-Analysis-2003-2023-
+This project analyses reported human trafficking offences between **2003 and 2023**, focusing on where offences were reported, how reporting patterns changed over time, and the types of exploitation represented in the dataset.  The Offences Dashboard provides an interactive way to explore trafficking offences across **countries, regions, years, and
